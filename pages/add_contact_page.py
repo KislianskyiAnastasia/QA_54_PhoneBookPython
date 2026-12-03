@@ -1,4 +1,6 @@
 import logging
+
+import allure
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
@@ -17,6 +19,9 @@ class ContactPage(BasePage):
     DESCRIPTION_INPUT = (By.CSS_SELECTOR, "input[placeholder='description']")
     BUTTON_SAVE = (By. XPATH, "//button[contains(., 'Save')]")
 
+
+
+    @allure.title("Add contact form")
     def open_contact_form(self):
         self.driver.find_element(*self.ADD_CONTACT_BUTTON).click()
 
