@@ -5,8 +5,8 @@ from models.contact import Contact
 from pages.add_contact_page import ContactPage
 
 fake = Faker()
-def test_add_contact_success(authenticated_client):
-    contact_page = ContactPage(authenticated_client)
+def test_add_contact_success(authenticated):
+    contact_page = ContactPage(authenticated)
     random_suffix = random.randint(10000, 99999)
     contact = Contact(
         "User_first_name",

@@ -41,7 +41,7 @@ def test_add_contact_success(authenticated, phone):
     assert contact_page.contact_card_visible(cantact.phone)
 
 
-# @pytest.mark.parametrize("phone",[fake.numerify("05#########")])
+@pytest.mark.parametrize("phone",[fake.numerify("05#########")])
 def test_add_contact_success_all_req_fields(authenticated,phone):
     contact_page = ContactPage(authenticated)
 

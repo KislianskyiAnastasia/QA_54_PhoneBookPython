@@ -1,7 +1,8 @@
 from pages import registration_page
 from pages.registration_page import RegistrationPage
-
-VALID_EMAIL = "anastasia_26@gmail.com"
+from  faker import Faker
+fake = Faker()
+VALID_EMAIL = fake.email()
 VALID_PASSWORD = "Asdasdasd236!"
 INVALID_EMAIL = "nastya_26gmail.com"
 INVALID_PASSWORD = "Asdasdasd246"

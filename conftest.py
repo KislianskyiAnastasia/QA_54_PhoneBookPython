@@ -28,15 +28,28 @@ def pytest_addoption(parser):
     choices=["chrome", "firefox"],
     help = "browser to run tests on Chrome or Firefox"
     )
+    parser.addoption(
+        "--headless",
+        action="store_true",
+        help="run browser in headless mode"
+    )
 
 @pytest.fixture
 
 def driver(request):
-    browser_name = request.config.getoption("browser").lower()
+    browser_name = request.config.getoption("--browser").lower()
+    headless = request.config.getoption("--headless")
+
     logger.info("Start browser")
     if browser_name=="chrome":
-        driver = webdriver.Chrome()
+        options = webdriver.ChromeOptions()
+        if headless:
+            options.add_argument("--headless=new")
+        driver = webdriver.Chrome(options=options)
     elif browser_name=="firefox":
+        options = webdriver.FirefoxOptions()
+        if headless:
+            options.add_argument("--headless")
         driver = webdriver.Firefox()
     else:
         raise Exception(f"Invalid browser:{browser_name}")
