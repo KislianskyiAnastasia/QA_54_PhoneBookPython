@@ -36,10 +36,10 @@ protobuf==7.36.2
 pycparser==3.12
 Pygments==2.21.0
 PyNaCl==1.6.2
-pyobjc-core==13.0
-pyobjc-framework-Cocoa==13.0
-pyobjc-framework-CoreBluetooth==13.0
-pyobjc-framework-libdispatch==13.0
+pyobjc-core==13.0; sys_platform == "darwin"
+pyobjc-framework-Cocoa==13.0; sys_platform == "darwin"
+pyobjc-framework-CoreBluetooth==13.0; sys_platform == "darwin"
+pyobjc-framework-libdispatch==13.0; sys_platform == "darwin"
 pyparsing==3.3.3
 Pypubsub==4.0.7
 pyserial==3.5
