@@ -1,0 +1,11 @@
+2026-12-07 18:31:42,949-INFO-conftest-Start browser
+2026-12-07 18:31:43,157-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:51795
+2026-12-07 18:31:44,350-DEBUG-urllib3.connectionpool-http://localhost:51795 "POST /session HTTP/1.1" 200 0
+2026-12-07 18:31:44,351-DEBUG-urllib3.connectionpool-http://localhost:51795 "POST /session/ad673674e2b589c058f733a47854649d/timeouts HTTP/1.1" 200 0
+2026-12-07 18:31:44,368-DEBUG-urllib3.connectionpool-http://localhost:51795 "POST /session/ad673674e2b589c058f733a47854649d/window/maximize HTTP/1.1" 200 0
+2026-12-07 18:31:45,186-DEBUG-urllib3.connectionpool-http://localhost:51795 "POST /session/ad673674e2b589c058f733a47854649d/url HTTP/1.1" 200 0
+2026-12-07 18:31:45,192-ERROR-conftest-Test failed: tests/test_contact_page.py::test_add_contact_success
+2026-12-07 18:31:45,239-DEBUG-urllib3.connectionpool-http://localhost:51795 "GET /session/ad673674e2b589c058f733a47854649d/screenshot HTTP/1.1" 200 0
+2026-12-07 18:31:45,240-INFO-conftest-Screenshot saved: /Users/nastakaluznaa/PythonProject/QA_54_PhoneBookPython/screenshots/test_add_contact_success_2026-12-07_18-31-45.png
+2026-12-07 18:31:45,240-INFO-conftest-End browser
+2026-12-07 18:31:45,295-DEBUG-urllib3.connectionpool-http://localhost:51795 "DELETE /session/ad673674e2b589c058f733a47854649d HTTP/1.1" 200 0
