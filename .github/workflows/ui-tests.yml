@@ -2,8 +2,8 @@ name: UI Tests
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 * * * *'
+#  schedule:
+#    - cron: '*/5 * * * *'
 #      - cron: '0 8 * * 1-5'
 #      - cron: '*/5 8-17 1-5'
 
