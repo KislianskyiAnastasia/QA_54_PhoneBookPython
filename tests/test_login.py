@@ -3,7 +3,7 @@ import logging
 from pages.login_page import LoginPage
 
 
-logger = logging.getLogger(__name__)
+# logger = logging.getLogger(__name__)
 
 VALID_EMAIL = "nastya_26@gmail.com"
 VALID_PASSWORD = "Asdasdasd246!"
