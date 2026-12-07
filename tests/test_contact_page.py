@@ -22,8 +22,8 @@ def test_add_contact_success(authenticated):
     contact_page.submit_contact()
     assert contact_page.contact_card_visible(contact.phone)
 
-def test_add_contact_all_req_fields_success(authenticated_client):
-    contact_page = ContactPage(authenticated_client)
+def test_add_contact_all_req_fields_success(authenticated):
+    contact_page = ContactPage(authenticated)
     contact = Contact(
         name = fake.name(),
         last_name =fake.last_name(),
